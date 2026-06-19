@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "prakt_zadanie1_Gaitov": {
+      "commandName": "Project"
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    }
+  }
+}

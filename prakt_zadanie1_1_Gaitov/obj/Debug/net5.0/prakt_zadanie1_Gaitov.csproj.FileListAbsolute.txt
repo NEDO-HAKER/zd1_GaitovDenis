@@ -1,0 +1,15 @@
+G:\sad1_bodrov_pr22\bin\Debug\net5.0\prakt_zadanie1_Gaitov.exe
+G:\sad1_bodrov_pr22\bin\Debug\net5.0\prakt_zadanie1_Gaitov.deps.json
+G:\sad1_bodrov_pr22\bin\Debug\net5.0\prakt_zadanie1_Gaitov.runtimeconfig.json
+G:\sad1_bodrov_pr22\bin\Debug\net5.0\prakt_zadanie1_Gaitov.runtimeconfig.dev.json
+G:\sad1_bodrov_pr22\bin\Debug\net5.0\prakt_zadanie1_Gaitov.dll
+G:\sad1_bodrov_pr22\bin\Debug\net5.0\prakt_zadanie1_Gaitov.pdb
+G:\sad1_bodrov_pr22\obj\Debug\net5.0\prakt_zadanie1_Gaitov.GeneratedMSBuildEditorConfig.editorconfig
+G:\sad1_bodrov_pr22\obj\Debug\net5.0\prakt_zadanie1_Gaitov.AssemblyInfoInputs.cache
+G:\sad1_bodrov_pr22\obj\Debug\net5.0\prakt_zadanie1_Gaitov.AssemblyInfo.cs
+G:\sad1_bodrov_pr22\obj\Debug\net5.0\prakt_zadanie1_Gaitov.csproj.CoreCompileInputs.cache
+G:\sad1_bodrov_pr22\obj\Debug\net5.0\prakt_zadanie1_Gaitov.dll
+G:\sad1_bodrov_pr22\obj\Debug\net5.0\refint\prakt_zadanie1_Gaitov.dll
+G:\sad1_bodrov_pr22\obj\Debug\net5.0\prakt_zadanie1_Gaitov.pdb
+G:\sad1_bodrov_pr22\obj\Debug\net5.0\prakt_zadanie1_Gaitov.genruntimeconfig.cache
+G:\sad1_bodrov_pr22\obj\Debug\net5.0\ref\prakt_zadanie1_Gaitov.dll

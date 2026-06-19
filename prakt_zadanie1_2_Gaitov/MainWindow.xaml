@@ -1,0 +1,69 @@
+﻿<Window x:Class="prakt_zadanie1_2_Gaitov.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:prakt_zadanie1_2_Gaitov"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="506.058" Width="873.72">
+    <Grid Margin="0,0,2,8">
+
+        <StackPanel>
+
+            <Menu HorizontalAlignment="Left" Height="405" Margin="19,31,0,0" VerticalAlignment="Top" Width="812">
+
+
+                <MenuItem Header="магазин" x:Name="zad1" Click="zad1_Click"/>
+
+                <MenuItem Header="playlist" x:Name="zad2" Click="zad2_Click"/>               
+
+            </Menu>
+
+        </StackPanel>
+
+        <Label Content="Магазин" Margin="372,35,336,390" FontSize="20" x:Name="label1" Visibility="Visible"/>
+
+        <Label Content="Добавление товаров" Margin="33,75,677,351" RenderTransformOrigin="0.5,0.5" x:Name="label2" Visibility="Visible"/>
+
+        <Label Content="Покупка" Margin="679,75,86,346" x:Name="label3" Visibility="Visible"/>
+
+        <Label Content="Прибыль магазина: 0" Margin="357,90,328,334" x:Name="label111" Visibility="Visible"/>
+
+        <TextBox TextWrapping="Wrap" Margin="39,165,686,270" TextChanged="TextBox_TextChanged" x:Name="textbox1" Visibility="Visible"/>
+
+        <TextBox TextWrapping="Wrap" Margin="40,241,688,196" x:Name="textbox2" Visibility="Visible"/>
+
+        <TextBox TextWrapping="Wrap" Margin="42,300,686,137" RenderTransformOrigin="0.483,-0.435" x:Name="textbox3" Visibility="Visible"/>
+
+        <Label Content="Введите количество" Margin="42,263,686,165" RenderTransformOrigin="0.66,1.265" x:Name="label4" Visibility="Visible"/>
+
+        <Label Content="Введите цену" Margin="40,202,685,228" x:Name="label5" Visibility="Visible"/>
+
+        <Label Content="Введите название" Margin="39,129,686,300" x:Name="label6" Visibility="Visible"/>
+
+        <Button Content="Добавить" Margin="42,371,693,67" Click="Button_Click" x:Name="button1" Visibility="Visible"/>
+
+        <TextBox TextWrapping="Wrap" RenderTransformOrigin="0.517,0.609" Margin="635,161,76,270" x:Name="textbox4" Visibility="Visible"/>
+
+        <Label Content="Введите название" Margin="646,123,53,310" x:Name="label7" Visibility="Visible"/>
+
+        <Button Content="Купить" Margin="656,200,100,232" Click="Button_Click_1" x:Name="button2" Visibility="Visible"/>
+
+
+
+
+
+        <Label Content="Плейлист" Margin="286,45,388,377" FontSize="20" x:Name="label11" Visibility="Hidden"/>
+        <TextBox TextWrapping="Wrap" Margin="475,124,259,309" x:Name="textbox22" Visibility="Hidden"/>
+        <TextBox TextWrapping="Wrap" Margin="286,124,444,311" x:Name="textbox33" Visibility="Hidden"/>
+        <TextBox TextWrapping="Wrap" Margin="90,124,639,311" RenderTransformOrigin="0.5,0.478" x:Name="textbox44" Visibility="Hidden"/>
+        <Button Content="Добавить" Margin="286,161,444,271" Click="Button_Click_2" x:Name="button11" Visibility="Hidden"/>
+        <Button Content="очистить" Margin="465,230,284,204" x:Name="button22" Click="button22_Click" Visibility="Hidden"/>
+        <Button Content="Предыдущая" Margin="88,228,671,204" x:Name="button33" Click="button33_Click" Visibility="Hidden"/>
+        <Button Content="Удалить" Margin="334,228,431,204" RenderTransformOrigin="0.465,0.571" x:Name="button44" Click="button44_Click" Visibility="Hidden" />
+        <Button Content="Следущая" Margin="219,228,554,204" x:Name="button55" Click="button55_Click" Visibility="Hidden"/>
+
+ <Label Content="Label" x:Name="info" Margin="226,300,388,125" Visibility="Hidden"/>
+    </Grid>
+
+</Window>

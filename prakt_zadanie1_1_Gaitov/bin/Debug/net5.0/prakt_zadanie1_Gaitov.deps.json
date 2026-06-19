@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "prakt_zadanie1_Gaitov/1.0.0": {
+        "runtime": {
+          "prakt_zadanie1_Gaitov.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "prakt_zadanie1_Gaitov/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

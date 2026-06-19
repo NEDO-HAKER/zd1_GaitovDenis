@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\prakt_zadanie1_2_Gaitov\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{808D1044-1B75-4CEA-81CF-CC5CFCB8D91E}|prakt_zadanie1_2_Gaitov.csproj|g:\\prakt_zadanie1_2_gaitov\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{808D1044-1B75-4CEA-81CF-CC5CFCB8D91E}|prakt_zadanie1_2_Gaitov.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{808D1044-1B75-4CEA-81CF-CC5CFCB8D91E}|zad2_bodrov_pr22.csproj|G:\\prakt_zadanie1_2_Gaitov\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{808D1044-1B75-4CEA-81CF-CC5CFCB8D91E}|zad2_bodrov_pr22.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{808D1044-1B75-4CEA-81CF-CC5CFCB8D91E}|zad2_bodrov_pr22.csproj|G:\\prakt_zadanie1_2_Gaitov\\shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{808D1044-1B75-4CEA-81CF-CC5CFCB8D91E}|zad2_bodrov_pr22.csproj|solutionrelative:shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{808D1044-1B75-4CEA-81CF-CC5CFCB8D91E}|zad2_bodrov_pr22.csproj|G:\\prakt_zadanie1_2_Gaitov\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{808D1044-1B75-4CEA-81CF-CC5CFCB8D91E}|zad2_bodrov_pr22.csproj|solutionrelative:playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{808D1044-1B75-4CEA-81CF-CC5CFCB8D91E}|zad2_bodrov_pr22.csproj|G:\\prakt_zadanie1_2_Gaitov\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{808D1044-1B75-4CEA-81CF-CC5CFCB8D91E}|zad2_bodrov_pr22.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "G:\\prakt_zadanie1_2_Gaitov\\Product.cs",
+              "RelativeDocumentMoniker": "Product.cs",
+              "ToolTip": "G:\\prakt_zadanie1_2_Gaitov\\Product.cs",
+              "RelativeToolTip": "Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T19:23:29.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Shop.cs",
+              "DocumentMoniker": "G:\\prakt_zadanie1_2_Gaitov\\Shop.cs",
+              "RelativeDocumentMoniker": "Shop.cs",
+              "ToolTip": "G:\\prakt_zadanie1_2_Gaitov\\Shop.cs",
+              "RelativeToolTip": "Shop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T19:04:27.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "G:\\prakt_zadanie1_2_Gaitov\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "G:\\prakt_zadanie1_2_Gaitov\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T11:01:21.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "G:\\prakt_zadanie1_2_Gaitov\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "G:\\prakt_zadanie1_2_Gaitov\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-15T11:01:06.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Playlist.cs",
+              "DocumentMoniker": "G:\\prakt_zadanie1_2_Gaitov\\Playlist.cs",
+              "RelativeDocumentMoniker": "Playlist.cs",
+              "ToolTip": "G:\\prakt_zadanie1_2_Gaitov\\Playlist.cs",
+              "RelativeToolTip": "Playlist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T11:00:50.842Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
